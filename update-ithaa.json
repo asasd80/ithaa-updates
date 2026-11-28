@@ -1,8 +1,8 @@
 {
-  "versionCode": 146,
-  "versionName": "4.6-ar",
-  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/ithaa-4.6.apk",
-  "sha256": "b5e26498dc769d771b44bdd350123a28176c5d952c9e56d499f36112bd71c2d5",
+  "versionCode": 147,
+  "versionName": "4.7-ar",
+  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/ithaa-4.7.apk",
+  "sha256": "c95f751d51a07da6bbc17e25040c89695990d1f1fa2be546f2e350e3714ab352",
   "minVersionCode": 0,
-  "notes": "• تغيير اسم قائمة «أغاني وطرب» إلى «إذاعات منوعة»\n• ترتيب القوائم يبدأ بالمفضلة ثم قرّاء القرآن\n• صور القنوات تتغير مع القناة"
+  "notes": "• 36 إذاعة تونسية جديدة في خانة تونس (الدول العربية) بشعاراتها\n• اسم «إذاعات منوعة» وترتيب القوائم الجديد"
 }
