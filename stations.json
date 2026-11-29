@@ -1,5 +1,5 @@
 {
- "version": 16,
+ "version": 17,
  "lists": {
   "mine": [
    {
@@ -5085,6 +5085,27 @@
     "country": "تونس",
     "countrycode": "TN",
     "state": "",
+    "language": "arabic",
+    "votes": 0,
+    "clickcount": 0,
+    "clicktrend": 0,
+    "codec": "MP3",
+    "bitrate": 128,
+    "hls": 0,
+    "lastcheckok": 1
+   },
+   {
+    "stationuuid": "ithaa-iq-e2a440cf",
+    "changeuuid": "e2a440cf-a18c-56bd-8fd9-5fb2e998d4b6",
+    "name": "راديو آشور",
+    "url": "https://eu7.fastcast4u.com/proxy/radioashur?mp=/1",
+    "url_resolved": "https://eu7.fastcast4u.com/proxy/radioashur?mp=/1",
+    "homepage": "https://zowaa.org/ashur-radio/",
+    "favicon": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/logos/iq-radio-ashur.png",
+    "tags": "iraq",
+    "country": "العراق",
+    "countrycode": "IQ",
+    "state": "بغديدا",
     "language": "arabic",
     "votes": 0,
     "clickcount": 0,
