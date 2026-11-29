@@ -1,5 +1,5 @@
 {
- "version": 17,
+ "version": 18,
  "lists": {
   "mine": [
    {
@@ -2967,6 +2967,27 @@
     "codec": "UNKNOWN",
     "bitrate": 0,
     "hls": 1,
+    "lastcheckok": 1
+   },
+   {
+    "stationuuid": "ithaa-0be7f9f63561",
+    "changeuuid": "0be7f9f6-3561-57cd-ab58-02049247fe02",
+    "name": "التسعينات",
+    "url": "https://stream.zeno.fm/epyrqyeohzdvv",
+    "url_resolved": "https://stream.zeno.fm/epyrqyeohzdvv",
+    "homepage": "https://zeno.fm/",
+    "favicon": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/logos/tisinat-90s.png",
+    "tags": "music,arabic,90s",
+    "country": "",
+    "countrycode": "",
+    "state": "",
+    "language": "arabic",
+    "votes": 0,
+    "clickcount": 0,
+    "clicktrend": 0,
+    "codec": "MP3",
+    "bitrate": 0,
+    "hls": 0,
     "lastcheckok": 1
    },
    {
