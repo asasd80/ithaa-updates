@@ -1,8 +1,8 @@
 {
-  "versionCode": 51,
-  "versionName": "5.1",
-  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-5.1.apk",
-  "sha256": "65aacb07f27ebe1821d9eca96cd654330b61177c4c5b0fc951435d736c10e12e",
+  "versionCode": 52,
+  "versionName": "5.2",
+  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-5.2.apk",
+  "sha256": "20d54a9626ee866c3ae1c0759f38dec7893b0a9331c880cd6585bda9a31f2a59",
   "minVersionCode": 0,
-  "notes": "• قوائم الإذاعات لا تخرج من بطاقتها\n• التاريخ داخل بطاقة زجاجية\n• نص الطقس والصلاة يظهر كاملاً\n• أرقام أكبر ومسافات صحيحة بين البطاقات"
+  "notes": "• مؤشر صوت بأعمدة على عرض البطاقة كاملاً\n• أيقونات السجل أعلى وتظهر كاملة مع أسمائها"
 }
