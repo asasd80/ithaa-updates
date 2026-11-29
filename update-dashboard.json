@@ -1,8 +1,8 @@
 {
-  "versionCode": 49,
-  "versionName": "4.9",
-  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-4.9.apk",
-  "sha256": "add585bd41e7408037939e4c18a7bdf4a5d1ba0cc76b4d59b9b5f96d1588834b",
+  "versionCode": 50,
+  "versionName": "5.0",
+  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-5.0.apk",
+  "sha256": "182669e6f396b1025e1e95b722f885172881eda2990b6567ba096bd25cfc0d52",
   "minVersionCode": 0,
-  "notes": "• سطر الصلاة بنفس شكل سطر الطقس مع رمز مسجد\n• سهم القبلة بنفس حجم وشكل سهم البوصلة\n• التاريخ الهجري بنفس حجم الميلادي\n• محاذاة الأرقام ومسافات متساوية بين السرعة والبوصلة والساعة"
+  "notes": "• مظهر زجاجي مثل «إذاعة» 5.1: خلفية من صورة الإذاعة، بطاقات زجاجية، حركة نابضية\n• زر تشغيل يتحول ▶ ⇄ ‖ وأرقام تتبدل بتلاشٍ ناعم\n• خط HarmonyOS Naskh\n• يمكن الرجوع للمظهر الكلاسيكي من الإعدادات ← المظهر"
 }
