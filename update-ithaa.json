@@ -1,8 +1,8 @@
 {
-  "versionCode": 147,
-  "versionName": "4.7-ar",
-  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/ithaa-4.7.apk",
-  "sha256": "c95f751d51a07da6bbc17e25040c89695990d1f1fa2be546f2e350e3714ab352",
+  "versionCode": 151,
+  "versionName": "5.1-ar",
+  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/ithaa-5.1.apk",
+  "sha256": "68e5215a1e61a437fcf474bafb9259214c7c398d173e098e262e1627fe8e78e6",
   "minVersionCode": 0,
-  "notes": "• 36 إذاعة تونسية جديدة في خانة تونس (الدول العربية) بشعاراتها\n• اسم «إذاعات منوعة» وترتيب القوائم الجديد"
+  "notes": "• واجهة جديدة بتصميم Liquid Glass وحركة سلسة بين القوائم\n• الدخول إلى أغاني المطرب وسور القارئ واختيار المقطع\n• الشعارات كاملة بلا قص، ومربعات أصغر على الهاتف، وزر للتحويل بين المربعات والقائمة\n• شاشة تشغيل كاملة بموجة صوت وزر تشغيل متحوّل\n• المنبّه والتسجيل والإعدادات الكاملة في «الواجهة الكلاسيكية»"
 }
