@@ -1,8 +1,8 @@
 {
-  "versionCode": 50,
-  "versionName": "5.0",
-  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-5.0.apk",
-  "sha256": "182669e6f396b1025e1e95b722f885172881eda2990b6567ba096bd25cfc0d52",
+  "versionCode": 51,
+  "versionName": "5.1",
+  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-5.1.apk",
+  "sha256": "65aacb07f27ebe1821d9eca96cd654330b61177c4c5b0fc951435d736c10e12e",
   "minVersionCode": 0,
-  "notes": "• مظهر زجاجي مثل «إذاعة» 5.1: خلفية من صورة الإذاعة، بطاقات زجاجية، حركة نابضية\n• زر تشغيل يتحول ▶ ⇄ ‖ وأرقام تتبدل بتلاشٍ ناعم\n• خط HarmonyOS Naskh\n• يمكن الرجوع للمظهر الكلاسيكي من الإعدادات ← المظهر"
+  "notes": "• قوائم الإذاعات لا تخرج من بطاقتها\n• التاريخ داخل بطاقة زجاجية\n• نص الطقس والصلاة يظهر كاملاً\n• أرقام أكبر ومسافات صحيحة بين البطاقات"
 }
