@@ -1,8 +1,8 @@
 {
-  "versionCode": 153,
-  "versionName": "5.3-ar",
-  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/ithaa-5.3.apk",
-  "sha256": "64f1a834e0db4921741c31f597ad4ae2afe33fe619d1b073d7a8c1a49aaeaf1a",
+  "versionCode": 154,
+  "versionName": "5.4-ar",
+  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/ithaa-5.4.apk",
+  "sha256": "0a7818bb4d539a6bb852455d9cff32dd3b82c76e07bed84201a79cf45858befc",
   "minVersionCode": 0,
-  "notes": "• شعارات التطبيق فقط في «الدول العربية» بدل الأيقونات القديمة\n• قائمة الإعدادات تظهر كاملة على شاشة السيارة\n• قوائم المحطات تتحدّث تلقائيًا عند العودة للتطبيق"
+  "notes": "• مؤقت الإيقاف والمنبّه وإعدادات التطبيق كأزرار في الواجهة الزجاجية\n• زر تسجيل في شاشة التشغيل\n• التحويل بين الواجهة الزجاجية والكلاسيكية من الإعدادات، والعودة للزجاج من قائمة الواجهة الكلاسيكية"
 }
