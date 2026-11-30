@@ -1,8 +1,8 @@
 {
-  "versionCode": 52,
-  "versionName": "5.2",
-  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-5.2.apk",
-  "sha256": "20d54a9626ee866c3ae1c0759f38dec7893b0a9331c880cd6585bda9a31f2a59",
+  "versionCode": 53,
+  "versionName": "5.3",
+  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-5.3.apk",
+  "sha256": "587fe9a307aeb23442f01127edfb23220e3dc9b1db3e8233690e7ac0faafb4bb",
   "minVersionCode": 0,
-  "notes": "• مؤشر صوت بأعمدة على عرض البطاقة كاملاً\n• أيقونات السجل أعلى وتظهر كاملة مع أسمائها"
+  "notes": "• يمكن استبدال الخريطة ببوصلة القبلة والشمال: الإعدادات ← بطاقة الخريطة تعرض"
 }
