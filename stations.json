@@ -1,5 +1,5 @@
 {
- "version": 20,
+ "version": 21,
  "lists": {
   "mine": [
    {
@@ -4366,7 +4366,7 @@
     "url": "https://manager8.streamradio.fr:2885/stream",
     "url_resolved": "https://manager8.streamradio.fr:2885/stream",
     "homepage": "https://www.tunisie-radio.com/alhayet-fm",
-    "favicon": "",
+    "favicon": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/logos/icons/countries-ithaa-tn-50bcbc64.png",
     "tags": "tunisia",
     "country": "تونس",
     "countrycode": "TN",
@@ -4639,7 +4639,7 @@
     "url": "https://mfmtunisie.toutech.net/mfmlive",
     "url_resolved": "https://mfmtunisie.toutech.net/mfmlive",
     "homepage": "https://www.tunisie-radio.com/mfm-tunisie",
-    "favicon": "",
+    "favicon": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/logos/icons/countries-ithaa-tn-e6354865.png",
     "tags": "tunisia",
     "country": "تونس",
     "countrycode": "TN",
@@ -4849,7 +4849,7 @@
     "url": "https://radio.babnet.net/?type=http",
     "url_resolved": "https://radio.babnet.net/?type=http",
     "homepage": "https://www.tunisie-radio.com/radio-babnet-tunisie",
-    "favicon": "",
+    "favicon": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/logos/icons/countries-ithaa-tn-03858eec.png",
     "tags": "tunisia",
     "country": "تونس",
     "countrycode": "TN",
