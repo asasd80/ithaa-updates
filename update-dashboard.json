@@ -1,8 +1,8 @@
 {
-  "versionCode": 54,
-  "versionName": "5.4",
-  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-5.4.apk",
-  "sha256": "df273566470d07e08ac4c405a164547e84953902dbc80f5f3a32ca4eae0440a6",
+  "versionCode": 55,
+  "versionName": "5.5",
+  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-5.5.apk",
+  "sha256": "8046ee72047b01dac00138f736c6e81e2ebae057e3de95ffce7ae3f4b9f1c0a0",
   "minVersionCode": 0,
-  "notes": "• شكل جديد لبوصلة القبلة والشمال: خط أحمر للشمال وخط أخضر للقبلة\n• يمكن استبدال الخريطة بها: الإعدادات ← بطاقة الخريطة تعرض"
+  "notes": "• بوصلة أنعم: GPS مع الجيروسكوب، وتنعيم لاتجاه GPS\n• الحسّاس المغناطيسي صار اختيارياً\n• عرض حسّاسات الشاشة في الإعدادات\n• إخفاء «بانتظار الموقع» فوق بوصلة القبلة"
 }
