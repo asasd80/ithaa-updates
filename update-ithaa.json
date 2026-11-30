@@ -1,8 +1,8 @@
 {
-  "versionCode": 154,
-  "versionName": "5.4-ar",
-  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/ithaa-5.4.apk",
-  "sha256": "0a7818bb4d539a6bb852455d9cff32dd3b82c76e07bed84201a79cf45858befc",
+  "versionCode": 158,
+  "versionName": "5.8-ar",
+  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/ithaa-5.8.apk",
+  "sha256": "074158d437c7b29754ecaf972f655b111e70410786f41a30bed773d13444c0a0",
   "minVersionCode": 0,
-  "notes": "• مؤقت الإيقاف والمنبّه وإعدادات التطبيق كأزرار في الواجهة الزجاجية\n• زر تسجيل في شاشة التشغيل\n• التحويل بين الواجهة الزجاجية والكلاسيكية من الإعدادات، والعودة للزجاج من قائمة الواجهة الكلاسيكية"
+  "notes": "• أيقونات جديدة بتصميم الكاسيت للقرّاء والمطربين والإذاعات\n• صور للقرّاء الذين لم تكن لهم صورة"
 }
