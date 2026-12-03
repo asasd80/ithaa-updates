@@ -1,8 +1,8 @@
 {
-  "versionCode": 158,
-  "versionName": "5.8-ar",
-  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/ithaa-5.8.apk",
-  "sha256": "074158d437c7b29754ecaf972f655b111e70410786f41a30bed773d13444c0a0",
+  "versionCode": 161,
+  "versionName": "5.9.2-ar",
+  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/ithaa-5.9.2.apk",
+  "sha256": "e535a25a551aa33e867e3686573ec984caf26e0851d6a672aad39edda63ff1b6",
   "minVersionCode": 0,
-  "notes": "• أيقونات جديدة بتصميم الكاسيت للقرّاء والمطربين والإذاعات\n• صور للقرّاء الذين لم تكن لهم صورة"
+  "notes": "• أوقات الصلاة والأذان\n• دعم Android Auto: تصفح الأقسام والأغاني والبحث الصوتي\n• صفحات الدول بدون قنوات التلاوات والدروس (انتقلت للإسلامية والقرّاء)\n• إخفاء إذاعات الشيعة والمسيحية"
 }
