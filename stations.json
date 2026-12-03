@@ -1,5 +1,5 @@
 {
- "version": 27,
+ "version": 28,
  "lists": {
   "mine": [
    {
@@ -4576,7 +4576,7 @@
     "url": "https://streaming.knoozfm.net/knoozfm",
     "url_resolved": "https://streaming.knoozfm.net/knoozfm",
     "homepage": "https://www.tunisie-radio.com/knooz-fm",
-    "favicon": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/logos/icons/countries-ithaa-tn-12ee4373.png",
+    "favicon": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/logos/icons/countries-ithaa-tn-12ee4373-v2.png",
     "tags": "tunisia",
     "country": "تونس",
     "countrycode": "TN",
