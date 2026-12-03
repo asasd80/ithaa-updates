@@ -1,8 +1,8 @@
 {
-  "versionCode": 55,
-  "versionName": "5.5",
-  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-5.5.apk",
-  "sha256": "8046ee72047b01dac00138f736c6e81e2ebae057e3de95ffce7ae3f4b9f1c0a0",
+  "versionCode": 56,
+  "versionName": "5.6",
+  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-5.6.apk",
+  "sha256": "2adc7582c3da52639d4d9d260652598a57424a1c5a29b91cf16abb48992e1e0a",
   "minVersionCode": 0,
-  "notes": "• بوصلة أنعم: GPS مع الجيروسكوب، وتنعيم لاتجاه GPS\n• الحسّاس المغناطيسي صار اختيارياً\n• عرض حسّاسات الشاشة في الإعدادات\n• إخفاء «بانتظار الموقع» فوق بوصلة القبلة"
+  "notes": "• حد سرعة الطريق: إشارة على العداد وتنبيه عند تجاوزه (طرق الكويت، بدون إنترنت)\n• ضبط هامش التنبيه من الإعدادات"
 }
