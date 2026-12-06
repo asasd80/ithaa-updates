@@ -1,8 +1,8 @@
 {
-  "versionCode": 56,
-  "versionName": "5.6",
-  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-5.6.apk",
-  "sha256": "2adc7582c3da52639d4d9d260652598a57424a1c5a29b91cf16abb48992e1e0a",
+  "versionCode": 57,
+  "versionName": "5.7",
+  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-5.7.apk",
+  "sha256": "869d1f5d76ca284222f733fd2438d9fe9dd95ae5b7cca99cdf798f7037cf4e4b",
   "minVersionCode": 0,
-  "notes": "• حد سرعة الطريق: إشارة على العداد وتنبيه عند تجاوزه (طرق الكويت، بدون إنترنت)\n• ضبط هامش التنبيه من الإعدادات"
+  "notes": "• الزجاج المتموّج: بطاقة المشغّل تتموّج مع الإيقاع، والضغط عليها يصنع تموّجاً\n• يمكن إيقافه من الإعدادات"
 }
