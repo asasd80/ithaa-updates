@@ -1,8 +1,8 @@
 {
-  "versionCode": 165,
-  "versionName": "5.9.6-ar",
-  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/ithaa-5.9.6.apk",
-  "sha256": "ce9e2a9bb86030cc8765fe275aae04c250b71cfa84aec2bca82495b17d6afd1c",
+  "versionCode": 166,
+  "versionName": "5.9.7-ar",
+  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/ithaa-5.9.7.apk",
+  "sha256": "abbb2677acd715a8b36fde1616be2cd171f5aa1d91aaf2ac27b56e8b21459510",
   "minVersionCode": 0,
-  "notes": "• حذف الواجهة الكلاسيكية: التطبيق يعمل بالواجهة الزجاجية فقط\n• الإعدادات والمنبّه ما زالت تفتح من الإعدادات"
+  "notes": "• إصلاح: تموّج الزجاج كان يتوقف بعد لمس البطاقة"
 }
