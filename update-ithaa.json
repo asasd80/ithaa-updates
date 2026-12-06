@@ -1,8 +1,8 @@
 {
-  "versionCode": 163,
-  "versionName": "5.9.4-ar",
-  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/ithaa-5.9.4.apk",
-  "sha256": "56950d48b1f42421cc3d95ab69fc50b41a004bc5d09e8a0c6e4ec5fec624b709",
+  "versionCode": 164,
+  "versionName": "5.9.5-ar",
+  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/ithaa-5.9.5.apk",
+  "sha256": "7f7aea5988c79b1699109908ab0064a57559f4ed0b77c344a50d1996782284f1",
   "minVersionCode": 0,
-  "notes": "• مشهد الصلاة: زجاج وضباب مع مواقيت اليوم والعد التنازلي، ويفتح عند الأذان\n• الأذان على الدقيقة"
+  "notes": "• الزجاج المتموّج: بطاقة التشغيل والمشغّل الصغير يتموّجان مع الإيقاع، والضغط على الزجاج يصنع تموّجاً\n• خيار «تموّج الزجاج مع الإيقاع» في الإعدادات\n• مع كل ما في 5.9.4: مشهد الصلاة والأذان على الدقيقة"
 }
