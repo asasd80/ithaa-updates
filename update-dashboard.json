@@ -1,8 +1,8 @@
 {
-  "versionCode": 57,
-  "versionName": "5.7",
-  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-5.7.apk",
-  "sha256": "869d1f5d76ca284222f733fd2438d9fe9dd95ae5b7cca99cdf798f7037cf4e4b",
+  "versionCode": 58,
+  "versionName": "5.8",
+  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-5.8.apk",
+  "sha256": "fccc0fedbce41631cbc59268a0a625b1b46ff76086e8b2c1d699f39307c64da2",
   "minVersionCode": 0,
-  "notes": "• الزجاج المتموّج: بطاقة المشغّل تتموّج مع الإيقاع، والضغط عليها يصنع تموّجاً\n• يمكن إيقافه من الإعدادات"
+  "notes": "• حذف المظهر الكلاسيكي: المظهر الزجاجي فقط"
 }
