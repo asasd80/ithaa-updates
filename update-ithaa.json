@@ -1,8 +1,8 @@
 {
-  "versionCode": 161,
-  "versionName": "5.9.2-ar",
-  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/ithaa-5.9.2.apk",
-  "sha256": "e535a25a551aa33e867e3686573ec984caf26e0851d6a672aad39edda63ff1b6",
+  "versionCode": 162,
+  "versionName": "5.9.3-ar",
+  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/ithaa-5.9.3.apk",
+  "sha256": "bb68e4ea907bae1a6ad65de81296c7bfa7e912ddf25e6f2dcd4b7b2156b8663d",
   "minVersionCode": 0,
-  "notes": "• أوقات الصلاة والأذان\n• دعم Android Auto: تصفح الأقسام والأغاني والبحث الصوتي\n• صفحات الدول بدون قنوات التلاوات والدروس (انتقلت للإسلامية والقرّاء)\n• إخفاء إذاعات الشيعة والمسيحية"
+  "notes": "• إصلاح تأخير الأذان: يُضبط الآن كمنبّه ساعة فيشتغل على الدقيقة"
 }
