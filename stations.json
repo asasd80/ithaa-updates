@@ -1,5 +1,5 @@
 {
- "version": 42,
+ "version": 43,
  "lists": {
   "mine": [
    {
@@ -4613,27 +4613,6 @@
     "url_resolved": "https://mazajfm.ice.infomaniak.ch/mazajfm-192.mp3",
     "homepage": "http://www.mazaj.fm/",
     "favicon": "file:///android_asset/logos/d04217b3-11be-4f7e-b6d7-8e238ca27efa.png",
-    "tags": "أغاني,طرب,music",
-    "country": "الأردن",
-    "countrycode": "JO",
-    "state": "",
-    "language": "arabic",
-    "votes": 0,
-    "clickcount": 0,
-    "clicktrend": 0,
-    "codec": "MP3",
-    "bitrate": 192,
-    "hls": 0,
-    "lastcheckok": 1
-   },
-   {
-    "stationuuid": "42f0f2b1-a1fc-4252-9e94-5a5e6c467c2d",
-    "changeuuid": "",
-    "name": "راديو دهب",
-    "url": "https://dahab.ice.infomaniak.ch/dahab-192.mp3",
-    "url_resolved": "https://dahab.ice.infomaniak.ch/dahab-192.mp3",
-    "homepage": "",
-    "favicon": "file:///android_asset/logos/42f0f2b1-a1fc-4252-9e94-5a5e6c467c2d.png",
     "tags": "أغاني,طرب,music",
     "country": "الأردن",
     "countrycode": "JO",
