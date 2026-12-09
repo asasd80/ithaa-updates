@@ -1,8 +1,8 @@
 {
-  "versionCode": 64,
-  "versionName": "5.9.5",
-  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-5.9.5.apk",
-  "sha256": "289fd98b5f5de377695b485eba7b636f79b662134987cd58e45887fa32c3b8da",
+  "versionCode": 65,
+  "versionName": "5.9.6",
+  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-5.9.6.apk",
+  "sha256": "a425afc65c68f78f6263dddeb3b98a82412803377de5e2c9d209253759907e6b",
   "minVersionCode": 0,
-  "notes": "• إصلاح إغلاق اللوحة بعد فتحها\n• التعيين كتطبيق رئيسي صار يدوياً من الإعدادات فقط\n• إلغاء يوتيوب\n• الشريط العلوي: الوقت والتاريخ والصلاة ودرجة الحرارة\n• السرعة في المنتصف، الإذاعة يسار، الخريطة والبوصلة يمين"
+  "notes": "• أرقام السرعة تدور مثل عدّاد السيارة\n• مسافة الرحلة تحت السرعة بأرقام دوّارة\n• إصلاح إغلاق اللوحة بعد فتحها\n• التعيين كتطبيق رئيسي صار يدوياً من الإعدادات فقط"
 }
