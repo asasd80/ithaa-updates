@@ -1,8 +1,8 @@
 {
-  "versionCode": 58,
-  "versionName": "5.8",
-  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-5.8.apk",
-  "sha256": "fccc0fedbce41631cbc59268a0a625b1b46ff76086e8b2c1d699f39307c64da2",
+  "versionCode": 59,
+  "versionName": "5.9",
+  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-5.9.apk",
+  "sha256": "8fc42270e79cca0b53722c8efaf473a33181c1baa795c4c984b423c2b3a7e73e",
   "minVersionCode": 0,
-  "notes": "• حذف المظهر الكلاسيكي: المظهر الزجاجي فقط"
+  "notes": "• يوتيوب داخل اللوحة: زر للتبديل بين الإذاعة ويوتيوب، بحث وأقسام جاهزة، ملء الشاشة، وخيار «الصوت فقط أثناء القيادة»\n• عدادان جديدان: تسلا والحلقة الفاخرة (اضغط العداد للتبديل)\n• اختيار خط الواجهة وحجمه\n• أقسام الشاشة: إخفاء أي قسم ويتوسع الباقي\n• شريط علوي: السيارة، التاريخ، الطقس، البلوتوث، البطارية، الوقت\n• لون إضاءة خاص"
 }
