@@ -1,8 +1,8 @@
 {
-  "versionCode": 62,
-  "versionName": "5.9.3",
-  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-5.9.3.apk",
-  "sha256": "14142220dcebf653ea2321d084ec7f6a545cf27e2211e8e262daa25a7fe7d212",
+  "versionCode": 63,
+  "versionName": "5.9.4",
+  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-5.9.4.apk",
+  "sha256": "ceed6e5211a271b2411bd73806a917f2a0aea74ad67cbc0e09dc384b053e3b61",
   "minVersionCode": 0,
-  "notes": "• إلغاء يوتيوب\n• الشريط العلوي: الوقت والتاريخ والصلاة ودرجة الحرارة\n• السرعة في المنتصف، الإذاعة يسار، الخريطة والبوصلة يمين"
+  "notes": "• إصلاح تكرار نافذة «تعيين كتطبيق رئيسي»\n• إلغاء يوتيوب\n• الشريط العلوي: الوقت والتاريخ والصلاة ودرجة الحرارة\n• السرعة في المنتصف، الإذاعة يسار، الخريطة والبوصلة يمين"
 }
