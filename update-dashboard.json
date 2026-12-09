@@ -1,8 +1,8 @@
 {
-  "versionCode": 60,
-  "versionName": "5.9.1",
-  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-5.9.1.apk",
-  "sha256": "20dc42cfdb3dce9bc8a15a73975165a8560773ffd57ba6e03efde61089317536",
+  "versionCode": 61,
+  "versionName": "5.9.2",
+  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-5.9.2.apk",
+  "sha256": "0f619fa0872c899e06a76f33e4d1d5883fdcbe25a0cfbaecab2f73e3c6a28e87",
   "minVersionCode": 0,
-  "notes": "• إذا تعذّر فتح يوتيوب ترجع البطاقة للإذاعة وتظهر رسالة بالسبب بدل توقف اللوحة"
+  "notes": "• زر على الخريطة للتبديل بين الخريطة والبوصلة\n• إخفاء أو إظهار العمود الأوسط من اللوحة السريعة\n• شعار التطبيق أعلى اليسار"
 }
