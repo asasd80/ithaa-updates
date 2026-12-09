@@ -1,8 +1,8 @@
 {
-  "versionCode": 68,
-  "versionName": "5.9.9",
-  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-5.9.9.apk",
-  "sha256": "ff884f9c789da9a40365e36c6c685b37702f393a20b196996151a97a2d5bc290",
+  "versionCode": 69,
+  "versionName": "6.0",
+  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-6.0.apk",
+  "sha256": "57221f632c8a2f246754ec8ca2351c4798b1517b7116611f9f61e71dca45deea",
   "minVersionCode": 0,
-  "notes": "• أرقام السرعة الدوّارة تبقى داخل البطاقة\n• إصلاح تداخل أرقام مسافة الرحلة مع السطر تحتها\n• مفاتيح الإعدادات المتحركة"
+  "notes": "• زر البوصلة تحت زر الملاحة، ولا يغطي السرعة على الخريطة\n• أرقام السرعة الدوّارة تبقى داخل البطاقة\n• إصلاح تداخل مسافة الرحلة\n• مفاتيح الإعدادات المتحركة"
 }
