@@ -1,8 +1,8 @@
 {
-  "versionCode": 65,
-  "versionName": "5.9.6",
-  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-5.9.6.apk",
-  "sha256": "a425afc65c68f78f6263dddeb3b98a82412803377de5e2c9d209253759907e6b",
+  "versionCode": 66,
+  "versionName": "5.9.7",
+  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-5.9.7.apk",
+  "sha256": "f35db9adb92841046c765374de7c90076f20266ef438a67b7850bbcdd9e2d386",
   "minVersionCode": 0,
-  "notes": "• أرقام السرعة تدور مثل عدّاد السيارة\n• مسافة الرحلة تحت السرعة بأرقام دوّارة\n• إصلاح إغلاق اللوحة بعد فتحها\n• التعيين كتطبيق رئيسي صار يدوياً من الإعدادات فقط"
+  "notes": "• مفاتيح الإعدادات الجديدة: المقبض يتمطّط ثم يرتدّ بنعومة\n• أرقام السرعة ومسافة الرحلة تدور مثل عدّاد السيارة\n• إصلاح إغلاق اللوحة بعد فتحها"
 }
