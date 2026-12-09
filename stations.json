@@ -1,5 +1,5 @@
 {
- "version": 43,
+ "version": 44,
  "lists": {
   "mine": [
    {
@@ -1135,27 +1135,6 @@
     "clicktrend": 0,
     "codec": "MP3",
     "bitrate": 48,
-    "hls": 0,
-    "lastcheckok": 1
-   },
-   {
-    "stationuuid": "4d851641-39f1-4e14-bf92-45dd2cfca5be",
-    "changeuuid": "",
-    "name": "إذاعة القرآن الكريم - صنعاء",
-    "url": "https://halo.streamerr.co/listen/quran_kareem/radio.mp3",
-    "url_resolved": "https://halo.streamerr.co/listen/quran_kareem/radio.mp3",
-    "homepage": "https://alquranradio.com/",
-    "favicon": "file:///android_asset/logos/4d851641-39f1-4e14-bf92-45dd2cfca5be.png",
-    "tags": "إسلامية,islam,quran",
-    "country": "اليمن",
-    "countrycode": "YE",
-    "state": "",
-    "language": "arabic",
-    "votes": 0,
-    "clickcount": 0,
-    "clicktrend": 0,
-    "codec": "MP3",
-    "bitrate": 80,
     "hls": 0,
     "lastcheckok": 1
    },
@@ -5919,27 +5898,6 @@
     "url_resolved": "https://radio.radiotunisienne.tn/rtci",
     "homepage": "https://www.tunisie-radio.com/live-rtci",
     "favicon": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/logos/icons/countries-ithaa-tn-92194368.png",
-    "tags": "tunisia",
-    "country": "تونس",
-    "countrycode": "TN",
-    "state": "",
-    "language": "arabic",
-    "votes": 0,
-    "clickcount": 0,
-    "clicktrend": 0,
-    "codec": "MP3",
-    "bitrate": 128,
-    "hls": 0,
-    "lastcheckok": 1
-   },
-   {
-    "stationuuid": "ithaa-tn-e6354865",
-    "changeuuid": "e6354865-3ee1-5a73-9939-604715aec7bd",
-    "name": "MFM تونس",
-    "url": "https://mfmtunisie.toutech.net/mfmlive",
-    "url_resolved": "https://mfmtunisie.toutech.net/mfmlive",
-    "homepage": "https://www.tunisie-radio.com/mfm-tunisie",
-    "favicon": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/logos/icons/countries-ithaa-tn-e6354865.png",
     "tags": "tunisia",
     "country": "تونس",
     "countrycode": "TN",
