@@ -1,8 +1,8 @@
 {
-  "versionCode": 69,
-  "versionName": "6.0",
-  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-6.0.apk",
-  "sha256": "57221f632c8a2f246754ec8ca2351c4798b1517b7116611f9f61e71dca45deea",
+  "versionCode": 70,
+  "versionName": "6.1",
+  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-6.1.apk",
+  "sha256": "c2f7cdbe84162da50110cfa5d4eab800d61ccf8c7ecddfaef8889006b35a5e0c",
   "minVersionCode": 0,
-  "notes": "• زر البوصلة تحت زر الملاحة، ولا يغطي السرعة على الخريطة\n• أرقام السرعة الدوّارة تبقى داخل البطاقة\n• إصلاح تداخل مسافة الرحلة\n• مفاتيح الإعدادات المتحركة"
+  "notes": "• الشريط العلوي على اليسار: الشعار ثم الوقت والتاريخ والصلاة والحرارة\n• لوحة السرعة على الخريطة أصغر، وتظهر فقط في وضع الملاحة\n• زر البوصلة تحت زر الملاحة"
 }
