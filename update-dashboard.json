@@ -1,8 +1,8 @@
 {
-  "versionCode": 72,
-  "versionName": "6.2.1",
-  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-6.2.1.apk",
-  "sha256": "430750d240a0988e528f17185392d9f52fde39f92c769dfc3e48235df44c3933",
+  "versionCode": 73,
+  "versionName": "6.3",
+  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-6.3.apk",
+  "sha256": "5be5fb460716f9b1484629ddb662013df43dc7bbe822b5cf3f99a02e1259da4a",
   "minVersionCode": 0,
-  "notes": "• إصلاح اتصال قطعة OBD (خطأ صلاحية BLUETOOTH_SCAN)\n• قراءات OBD في المنتصف بشكل «عنبر»"
+  "notes": "• واجهة جديدة «شاشة OBD»: الخريطة والطقس يسار، شاشة OBD في الوسط، الساعة الكبيرة والإذاعة يمين\n• تقدر ترجع للواجهة السابقة من الإعدادات ← العمود الأوسط يعرض\n• إصلاح اتصال قطعة OBD"
 }
