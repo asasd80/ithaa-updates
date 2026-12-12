@@ -1,8 +1,8 @@
 {
-  "versionCode": 70,
-  "versionName": "6.1",
-  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-6.1.apk",
-  "sha256": "c2f7cdbe84162da50110cfa5d4eab800d61ccf8c7ecddfaef8889006b35a5e0c",
+  "versionCode": 71,
+  "versionName": "6.2",
+  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-6.2.apk",
+  "sha256": "dcf7b6fd5128091a481389e7762cfb7aee6c8980627e6b4a89c331ff94749e0c",
   "minVersionCode": 0,
-  "notes": "• الشريط العلوي على اليسار: الشعار ثم الوقت والتاريخ والصلاة والحرارة\n• لوحة السرعة على الخريطة أصغر، وتظهر فقط في وضع الملاحة\n• زر البوصلة تحت زر الملاحة"
+  "notes": "• قراءات OBD في المنتصف بشكل «عنبر»: حرارة المحرك، الدورات، البطارية، الأعطال\n• الشريط العلوي على اليسار\n• لوحة السرعة على الخريطة أصغر"
 }
