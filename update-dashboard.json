@@ -1,8 +1,8 @@
 {
-  "versionCode": 74,
-  "versionName": "6.4",
-  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-6.4.apk",
-  "sha256": "352fbe2966b0960ce24b52da71aca240d26bc4dabfb35be47ffef699bae2ac70",
+  "versionCode": 75,
+  "versionName": "6.5",
+  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-6.5.apk",
+  "sha256": "3a57875aeeecf5691db263682a6afa1d87f487f469de3403338bf78d9a8070a1",
   "minVersionCode": 0,
-  "notes": "• واجهة جديدة «واجهة القيادة» لمن ما عنده OBD: السرعة على طريق متحرك ببطاقة زرقاء\n• شاشة OBD: مسافات أقرب، والساعة والتاريخ والصلاة متقاربة\n• تختار الواجهة من الإعدادات ← العمود الأوسط يعرض"
+  "notes": "• السرعة في العدّاد الكبير بالوسط، والدورات في الخانات\n• أرقام OBD أكبر\n• شريط التطبيقات أصغر\n• الساعة أصغر والتاريخ ما يغطيها"
 }
