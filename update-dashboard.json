@@ -1,8 +1,8 @@
 {
-  "versionCode": 73,
-  "versionName": "6.3",
-  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-6.3.apk",
-  "sha256": "5be5fb460716f9b1484629ddb662013df43dc7bbe822b5cf3f99a02e1259da4a",
+  "versionCode": 74,
+  "versionName": "6.4",
+  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-6.4.apk",
+  "sha256": "352fbe2966b0960ce24b52da71aca240d26bc4dabfb35be47ffef699bae2ac70",
   "minVersionCode": 0,
-  "notes": "• واجهة جديدة «شاشة OBD»: الخريطة والطقس يسار، شاشة OBD في الوسط، الساعة الكبيرة والإذاعة يمين\n• تقدر ترجع للواجهة السابقة من الإعدادات ← العمود الأوسط يعرض\n• إصلاح اتصال قطعة OBD"
+  "notes": "• واجهة جديدة «واجهة القيادة» لمن ما عنده OBD: السرعة على طريق متحرك ببطاقة زرقاء\n• شاشة OBD: مسافات أقرب، والساعة والتاريخ والصلاة متقاربة\n• تختار الواجهة من الإعدادات ← العمود الأوسط يعرض"
 }
