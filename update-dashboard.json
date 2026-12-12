@@ -1,8 +1,8 @@
 {
-  "versionCode": 71,
-  "versionName": "6.2",
-  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-6.2.apk",
-  "sha256": "dcf7b6fd5128091a481389e7762cfb7aee6c8980627e6b4a89c331ff94749e0c",
+  "versionCode": 72,
+  "versionName": "6.2.1",
+  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-6.2.1.apk",
+  "sha256": "430750d240a0988e528f17185392d9f52fde39f92c769dfc3e48235df44c3933",
   "minVersionCode": 0,
-  "notes": "• قراءات OBD في المنتصف بشكل «عنبر»: حرارة المحرك، الدورات، البطارية، الأعطال\n• الشريط العلوي على اليسار\n• لوحة السرعة على الخريطة أصغر"
+  "notes": "• إصلاح اتصال قطعة OBD (خطأ صلاحية BLUETOOTH_SCAN)\n• قراءات OBD في المنتصف بشكل «عنبر»"
 }
