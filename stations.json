@@ -1,5 +1,5 @@
 {
- "version": 45,
+ "version": 46,
  "lists": {
   "mine": [
    {
@@ -5475,7 +5475,7 @@
     "url": "https://stream.zeno.fm/9vrahqqfuuhvv",
     "url_resolved": "https://stream.zeno.fm/9vrahqqfuuhvv",
     "homepage": "https://stream.zeno.fm/9vrahqqfuuhvv",
-    "favicon": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/logos/singer-fairuz.png",
+    "favicon": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/logos/icons/singers-215dd8ad-56af-4234-9ace-573b20567d28-v2.png",
     "tags": "أغاني,طرب,music",
     "country": "لبنان",
     "countrycode": "LB",
@@ -5496,7 +5496,7 @@
     "url": "https://stream.zeno.fm/xkhnk4vee18uv",
     "url_resolved": "https://stream.zeno.fm/xkhnk4vee18uv",
     "homepage": "https://zeno.fm/radio/faerowz/",
-    "favicon": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/logos/icons/singers-f0d6b0a0-a6b7-4574-8921-f581357ea998.png",
+    "favicon": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/logos/icons/singers-f0d6b0a0-a6b7-4574-8921-f581357ea998-v2.png",
     "tags": "أغاني,طرب,music",
     "country": "لبنان",
     "countrycode": "LB",
@@ -5576,11 +5576,11 @@
    {
     "stationuuid": "7eb9e8cd-bf7f-4bcc-afe2-3f56608911e6",
     "changeuuid": "",
-    "name": "إليسا FM",
+    "name": "إليسا",
     "url": "https://stream.zeno.fm/v7n499m8ckhvv",
     "url_resolved": "https://stream.zeno.fm/v7n499m8ckhvv",
     "homepage": "https://zeno.fm/",
-    "favicon": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/logos/icons/singers-7eb9e8cd-bf7f-4bcc-afe2-3f56608911e6.png",
+    "favicon": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/logos/icons/singers-7eb9e8cd-bf7f-4bcc-afe2-3f56608911e6-v2.png",
     "tags": "أغاني,طرب,music",
     "country": "مصر",
     "countrycode": "EG",
