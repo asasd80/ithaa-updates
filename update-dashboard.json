@@ -1,8 +1,8 @@
 {
-  "versionCode": 76,
-  "versionName": "6.5.1",
-  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-6.5.1.apk",
-  "sha256": "3f8de44fe6b3ab42024a0d8d6f8a4286d7c8ccbbc63dbbff41ff84162c7333c6",
+  "versionCode": 77,
+  "versionName": "6.6",
+  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-6.6.apk",
+  "sha256": "254e7a5c9cd49bad60fbb3e2d749dc04178ffe455ffeed04a16a9ecc836a72de",
   "minVersionCode": 0,
-  "notes": "• مربّع الطقس يظهر كامل مع وصف الجو\n• السرعة في العدّاد الكبير، أرقام OBD أكبر، شريط التطبيقات أصغر"
+  "notes": "• التحديثات صارت أول الإعدادات\n• إعلان على اللوحة وإشعار لما يتوفر تحديث جديد\n• مربّع الطقس يظهر كامل"
 }
