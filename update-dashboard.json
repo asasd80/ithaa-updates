@@ -1,8 +1,8 @@
 {
-  "versionCode": 75,
-  "versionName": "6.5",
-  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-6.5.apk",
-  "sha256": "3a57875aeeecf5691db263682a6afa1d87f487f469de3403338bf78d9a8070a1",
+  "versionCode": 76,
+  "versionName": "6.5.1",
+  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-6.5.1.apk",
+  "sha256": "3f8de44fe6b3ab42024a0d8d6f8a4286d7c8ccbbc63dbbff41ff84162c7333c6",
   "minVersionCode": 0,
-  "notes": "• السرعة في العدّاد الكبير بالوسط، والدورات في الخانات\n• أرقام OBD أكبر\n• شريط التطبيقات أصغر\n• الساعة أصغر والتاريخ ما يغطيها"
+  "notes": "• مربّع الطقس يظهر كامل مع وصف الجو\n• السرعة في العدّاد الكبير، أرقام OBD أكبر، شريط التطبيقات أصغر"
 }
