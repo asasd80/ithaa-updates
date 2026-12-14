@@ -1,5 +1,5 @@
 {
- "version": 46,
+ "version": 47,
  "lists": {
   "mine": [
    {
@@ -5297,27 +5297,6 @@
     "hls": 0,
     "lastcheckok": 1,
     "languagecodes": "ar"
-   },
-   {
-    "stationuuid": "5dbaa836-db80-569e-b7c2-92389d4b7e47",
-    "changeuuid": "5dbaa836-db80-569e-b7c2-92389d4b7e47",
-    "name": "صوت الخليج (بث 2)",
-    "url": "https://live.kwikmotion.com/qmcslkr2radiolive/slkr2radio/playlist.m3u8",
-    "url_resolved": "https://live.kwikmotion.com/qmcslkr2radiolive/slkr2radio/playlist.m3u8",
-    "homepage": "https://www.soutalkhaleej.fm/",
-    "favicon": "file:///android_asset/logos/5dbaa836-db80-569e-b7c2-92389d4b7e47.png",
-    "tags": "khaleeji,arabic music",
-    "country": "Qatar",
-    "countrycode": "QA",
-    "state": "",
-    "language": "arabic",
-    "votes": 0,
-    "clickcount": 0,
-    "clicktrend": 0,
-    "codec": "AAC",
-    "bitrate": 96,
-    "hls": 1,
-    "lastcheckok": 1
    },
    {
     "stationuuid": "ithaa-artworld",
