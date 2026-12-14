@@ -1,5 +1,5 @@
 {
- "version": 49,
+ "version": 50,
  "lists": {
   "mine": [
    {
@@ -830,7 +830,7 @@
     "url": "https://stream.damasradio.fm/radio",
     "url_resolved": "https://stream.damasradio.fm/radio",
     "homepage": "https://damasradio.fm/",
-    "favicon": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/logos/icons/news-3ad17e62-bd70-4dbd-9885-80a5b7b1fd28.png",
+    "favicon": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/logos/icons/news-3ad17e62-bd70-4dbd-9885-80a5b7b1fd28-v2.png",
     "tags": "أخبار,news",
     "country": "سوريا",
     "countrycode": "SY",
