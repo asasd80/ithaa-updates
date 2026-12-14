@@ -1,5 +1,5 @@
 {
- "version": 48,
+ "version": 49,
  "lists": {
   "mine": [
    {
@@ -810,6 +810,27 @@
     "url_resolved": "https://asima.out.airtime.pro/asima_a",
     "homepage": "https://asima.airtime.pro/",
     "favicon": "file:///android_asset/logos/e313b22d-afdd-4265-94da-1081e30a3e26.png",
+    "tags": "أخبار,news",
+    "country": "سوريا",
+    "countrycode": "SY",
+    "state": "",
+    "language": "arabic",
+    "votes": 0,
+    "clickcount": 0,
+    "clicktrend": 0,
+    "codec": "MP3",
+    "bitrate": 128,
+    "hls": 0,
+    "lastcheckok": 1
+   },
+   {
+    "stationuuid": "3ad17e62-bd70-4dbd-9885-80a5b7b1fd28",
+    "changeuuid": "3ad17e62-bd70-4dbd-9885-80a5b7b1fd28",
+    "name": "إذاعة دمشق",
+    "url": "https://stream.damasradio.fm/radio",
+    "url_resolved": "https://stream.damasradio.fm/radio",
+    "homepage": "https://damasradio.fm/",
+    "favicon": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/logos/icons/news-3ad17e62-bd70-4dbd-9885-80a5b7b1fd28.png",
     "tags": "أخبار,news",
     "country": "سوريا",
     "countrycode": "SY",
