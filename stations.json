@@ -1,5 +1,5 @@
 {
- "version": 53,
+ "version": 54,
  "lists": {
   "mine": [
    {
@@ -5075,27 +5075,6 @@
     "url_resolved": "https://cdn.live.easybroadcast.io/medi1radio/Tarab",
     "homepage": "https://www.medi1.com/",
     "favicon": "file:///android_asset/logos/2067f466-399f-440b-9b32-70d8832eb46b.png",
-    "tags": "أغاني,طرب,music",
-    "country": "المغرب",
-    "countrycode": "MA",
-    "state": "",
-    "language": "arabic",
-    "votes": 0,
-    "clickcount": 0,
-    "clicktrend": 0,
-    "codec": "MP3",
-    "bitrate": 128,
-    "hls": 0,
-    "lastcheckok": 1
-   },
-   {
-    "stationuuid": "9e88f54e-7a06-4225-a01e-9644a48d8499",
-    "changeuuid": "",
-    "name": "مدينة FM طرب",
-    "url": "https://medinatarab.ice.infomaniak.ch/medinatarab-128.mp3",
-    "url_resolved": "https://medinatarab.ice.infomaniak.ch/medinatarab-128.mp3",
-    "homepage": "https://medinafm.ma/",
-    "favicon": "file:///android_asset/logos/9e88f54e-7a06-4225-a01e-9644a48d8499.png",
     "tags": "أغاني,طرب,music",
     "country": "المغرب",
     "countrycode": "MA",
