@@ -1,5 +1,5 @@
 {
- "version": 60,
+ "version": 61,
  "lists": {
   "mine": [
    {
@@ -4504,8 +4504,8 @@
     "stationuuid": "fc985cbf-dc77-4f7a-b353-d981c1344c9b",
     "changeuuid": "",
     "name": "روتانا FM",
-    "url": "http://philae.shoutca.st:8250/stream",
-    "url_resolved": "http://philae.shoutca.st:8250/stream",
+    "url": "https://rotanafm128.radioca.st/stream.mp3",
+    "url_resolved": "https://rotanafm128.radioca.st/stream.mp3",
     "homepage": "https://rotana.net/",
     "favicon": "file:///android_asset/logos/fc985cbf-dc77-4f7a-b353-d981c1344c9b.png",
     "tags": "أغاني,طرب,music",
