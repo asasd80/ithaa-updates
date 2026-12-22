@@ -1,5 +1,5 @@
 {
- "version": 59,
+ "version": 60,
  "lists": {
   "mine": [
    {
@@ -5437,6 +5437,27 @@
     "tags": "songs,abu bakr salem",
     "country": "Saudi Arabia",
     "countrycode": "SA",
+    "state": "",
+    "language": "arabic",
+    "votes": 0,
+    "clickcount": 0,
+    "clicktrend": 0,
+    "codec": "MP3",
+    "bitrate": 128,
+    "hls": 0,
+    "lastcheckok": 1
+   },
+   {
+    "stationuuid": "580ef7ef-3ebe-45fd-8c90-25e365c64bc3",
+    "changeuuid": "",
+    "name": "عبد الحليم حافظ",
+    "url": "https://stream.wa3.live/wa3.mp3",
+    "url_resolved": "https://stream.wa3.live/wa3.mp3",
+    "homepage": "https://zeno.fm/radio/abdel-halim-hafez/",
+    "favicon": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/logos/icons/singers-580ef7ef-3ebe-45fd-8c90-25e365c64bc3.png",
+    "tags": "أغاني,طرب,music",
+    "country": "مصر",
+    "countrycode": "EG",
     "state": "",
     "language": "arabic",
     "votes": 0,
