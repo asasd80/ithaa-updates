@@ -1,8 +1,8 @@
 {
-  "versionCode": 77,
-  "versionName": "6.6",
-  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-6.6.apk",
-  "sha256": "254e7a5c9cd49bad60fbb3e2d749dc04178ffe455ffeed04a16a9ecc836a72de",
+  "versionCode": 80,
+  "versionName": "6.7.2",
+  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/lawhat-ithaa-6.7.2.apk",
+  "sha256": "dc4e5582dacf40c6817b6fd4956798c9c14d6a26e6998a4c4475e939a6c44bd3",
   "minVersionCode": 0,
-  "notes": "• التحديثات صارت أول الإعدادات\n• إعلان على اللوحة وإشعار لما يتوفر تحديث جديد\n• مربّع الطقس يظهر كامل"
+  "notes": "• «سيارتي»: سجل الرحلات، تشخيص السيارة، تذكير الزيت، مشغّل الموسيقى، مكتبة السيارات، مستكشف MCU\n• عدّاد عائم فوق Waze والخرائط\n• رسائل تنبيه زجاجية صغيرة على اليسار\n• خط القاهرة ولون خط موحّد\n• إصلاح شريط Waze وأرقام السرعة العربية"
 }
