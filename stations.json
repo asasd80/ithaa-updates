@@ -1,5 +1,5 @@
 {
- "version": 69,
+ "version": 70,
  "lists": {
   "mine": [
    {
@@ -820,27 +820,6 @@
     "clicktrend": 0,
     "codec": "MP3",
     "bitrate": 0,
-    "hls": 0,
-    "lastcheckok": 1
-   },
-   {
-    "stationuuid": "738e0842-090f-4d8f-9d52-c48af3e4a1c8",
-    "changeuuid": "",
-    "name": "راديو النعيمة - لبنان",
-    "url": "https://audio.osina.cloud:7777/stream",
-    "url_resolved": "https://audio.osina.cloud:7777/stream",
-    "homepage": "https://enooma.com/",
-    "favicon": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/logos/icons/news-738e0842-090f-4d8f-9d52-c48af3e4a1c8.png",
-    "tags": "أخبار,news",
-    "country": "لبنان",
-    "countrycode": "LB",
-    "state": "",
-    "language": "arabic",
-    "votes": 0,
-    "clickcount": 0,
-    "clicktrend": 0,
-    "codec": "MP3",
-    "bitrate": 128,
     "hls": 0,
     "lastcheckok": 1
    },
