@@ -1,5 +1,5 @@
 {
- "version": 70,
+ "version": 71,
  "lists": {
   "mine": [
    {
@@ -5327,7 +5327,7 @@
     "url": "https://stream.zeno.fm/rtf87myvyc9uv",
     "url_resolved": "https://stream.zeno.fm/rtf87myvyc9uv",
     "homepage": "",
-    "favicon": "",
+    "favicon": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/logos/sawt-alhob.png",
     "tags": "music",
     "country": "",
     "countrycode": "",
@@ -5348,7 +5348,7 @@
     "url": "https://cast5.my-control-panel.com/proxy/marrakec/stream",
     "url_resolved": "https://cast5.my-control-panel.com/proxy/marrakec/stream",
     "homepage": "",
-    "favicon": "",
+    "favicon": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/logos/radio-plus-marrakech.png",
     "tags": "morocco,music",
     "country": "المغرب",
     "countrycode": "MA",
