@@ -5319,6 +5319,27 @@
     "bitrate": 128,
     "hls": 0,
     "lastcheckok": 1
+   },
+   {
+    "stationuuid": "ithaa-sawt-alhob",
+    "changeuuid": "ithaa-sawt-alhob",
+    "name": "صوت الحب",
+    "url": "https://stream.zeno.fm/rtf87myvyc9uv",
+    "url_resolved": "https://stream.zeno.fm/rtf87myvyc9uv",
+    "homepage": "",
+    "favicon": "",
+    "tags": "music",
+    "country": "",
+    "countrycode": "",
+    "state": "",
+    "language": "arabic",
+    "votes": 0,
+    "clickcount": 0,
+    "clicktrend": 0,
+    "codec": "MP3",
+    "bitrate": 128,
+    "hls": 0,
+    "lastcheckok": 1
    }
   ],
   "singers": [
