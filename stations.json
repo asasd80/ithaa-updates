@@ -1,5 +1,5 @@
 {
- "version": 71,
+ "version": 72,
  "lists": {
   "mine": [
    {
@@ -779,27 +779,6 @@
     "codec": "MP3",
     "bitrate": 128,
     "hls": 0,
-    "lastcheckok": 1
-   },
-   {
-    "stationuuid": "3ad17e62-bd70-4dbd-9885-80a5b7b1fd28",
-    "changeuuid": "3ad17e62-bd70-4dbd-9885-80a5b7b1fd28",
-    "name": "إذاعة دمشق",
-    "url": "https://radiodamascus.ortas.live/RDimshq/RDimshqAudioLive/playlist.m3u8",
-    "url_resolved": "https://radiodamascus.ortas.live/RDimshq/RDimshqAudioLive/playlist.m3u8",
-    "homepage": "https://damasradio.fm/",
-    "favicon": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/logos/icons/news-3ad17e62-bd70-4dbd-9885-80a5b7b1fd28-v2.png",
-    "tags": "أخبار,news",
-    "country": "سوريا",
-    "countrycode": "SY",
-    "state": "",
-    "language": "arabic",
-    "votes": 0,
-    "clickcount": 0,
-    "clicktrend": 0,
-    "codec": "UNKNOWN",
-    "bitrate": 0,
-    "hls": 1,
     "lastcheckok": 1
    },
    {
