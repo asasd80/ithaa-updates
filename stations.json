@@ -5340,6 +5340,27 @@
     "bitrate": 128,
     "hls": 0,
     "lastcheckok": 1
+   },
+   {
+    "stationuuid": "ithaa-marrakechplus",
+    "changeuuid": "ithaa-marrakechplus",
+    "name": "مراكش بلس - المغرب",
+    "url": "https://cast5.my-control-panel.com/proxy/marrakec/stream",
+    "url_resolved": "https://cast5.my-control-panel.com/proxy/marrakec/stream",
+    "homepage": "",
+    "favicon": "",
+    "tags": "morocco,music",
+    "country": "المغرب",
+    "countrycode": "MA",
+    "state": "",
+    "language": "arabic",
+    "votes": 0,
+    "clickcount": 0,
+    "clicktrend": 0,
+    "codec": "MP3",
+    "bitrate": 128,
+    "hls": 0,
+    "lastcheckok": 1
    }
   ],
   "singers": [
