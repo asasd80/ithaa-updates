@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>إذاعة — تحميل التطبيقات</title>
+<meta name="description" content="حمّل تطبيقات إذاعة: إذاعة للجوال والسيارة، إذاعة TV للتلفزيون، ولوحة إذاعة لشاشة السيارة.">
+<link rel="icon" href="img/ithaa.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#000;--card:#111;--line:#222;--txt:#fff;--mut:#9a9a9a;--red:#e2232a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{padding:56px 0 28px;text-align:center}
+.dial{width:min(380px,76vw);margin:0 auto 18px;display:block}
+h1{font-size:clamp(28px,5vw,44px);font-weight:700}
+.sub{color:var(--mut);margin-top:6px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px;margin:34px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:14px;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);border-color:#333}
+.top{display:flex;align-items:center;gap:14px}
+.top img{width:64px;height:64px;border-radius:16px;background:#fff}
+.top h2{font-size:22px}
+.ver{color:var(--mut);font-size:14px}
+.card p{color:#cfcfcf;font-size:15px;flex:1}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;background:var(--red);color:#fff;text-decoration:none;font-weight:700;border-radius:14px;padding:13px 18px;font-size:17px}
+.btn:hover{filter:brightness(1.1)}
+.btn svg{width:20px;height:20px}
+.link{font-size:12.5px;color:var(--mut);direction:ltr;text-align:left;word-break:break-all;background:#0a0a0a;border:1px solid var(--line);border-radius:10px;padding:8px 10px;cursor:pointer}
+.link:hover{color:#fff}
+.notes{font-size:13.5px;color:var(--mut);white-space:pre-line;border-top:1px solid var(--line);padding-top:10px}
+section.help{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;margin-bottom:22px}
+section.help h3{font-size:20px;margin-bottom:10px}
+section.help ol{padding-inline-start:22px;color:#cfcfcf}
+section.help li{margin:4px 0}
+code{background:#000;border:1px solid var(--line);padding:1px 7px;border-radius:7px;direction:ltr;display:inline-block}
+.stats{display:flex;justify-content:center;gap:28px;color:var(--mut);font-size:15px;flex-wrap:wrap}
+.stats b{color:#fff;font-size:20px;display:block;text-align:center}
+footer{text-align:center;color:#555;font-size:13px;padding:30px 0 40px}
+.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%) translateY(80px);background:#fff;color:#000;padding:10px 18px;border-radius:12px;font-weight:600;transition:transform .3s,opacity .3s;opacity:0}
+.toast.on{transform:translateX(-50%) translateY(0);opacity:1}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <img class="dial" src="img/tv-logo.png" alt="">
+  <h1>تطبيقات إذاعة</h1>
+  <div class="sub">إذاعات عربية وإسلامية وقرّاء ومطربين — للجوال والسيارة والتلفزيون</div>
+  <div class="stats" style="margin-top:22px">
+    <div><b id="nSt">—</b>محطة وقناة</div>
+    <div><b>22</b>دولة عربية</div>
+    <div><b>مجاني</b>بدون إعلانات</div>
+  </div>
+</header>
+
+<div class="grid">
+  <div class="card" data-json="update-ithaa.json">
+    <div class="top"><img src="img/ithaa.png" alt=""><div><h2>إذاعة</h2><div class="ver">للجوال وشاشة السيارة · <span class="v">…</span></div></div></div>
+    <p>الإذاعات العربية والإسلامية وقرّاء القرآن وقنوات المطربين، بواجهة زجاجية مريحة، ويدعم Android Auto.</p>
+    <a class="btn" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>تحميل</a>
+    <div class="link" title="نسخ الرابط"></div>
+    <div class="notes"></div>
+  </div>
+
+  <div class="card" data-json="update-ithaa-tv.json">
+    <div class="top"><img src="img/tv.png" alt=""><div><h2>إذاعة TV</h2><div class="ver">للتلفزيون والريموت · <span class="v">…</span></div></div></div>
+    <p>نفس القوائم على شاشة التلفزيون: Android TV وGoogle TV وFire TV Stick وأجهزة TV Box، والتحكم كامل بالريموت.</p>
+    <a class="btn" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>تحميل</a>
+    <div class="link" title="نسخ الرابط"></div>
+    <div class="notes"></div>
+  </div>
+
+  <div class="card" data-json="update-dashboard.json">
+    <div class="top"><img src="img/lawha.png" alt=""><div><h2>لوحة إذاعة</h2><div class="ver">واجهة رئيسية للسيارة · <span class="v">…</span></div></div></div>
+    <p>لوحة السيارة: خريطة، عدّاد سرعة رقمي وبوصلة، تنبيه حدود السرعة، واختصار مباشر لتطبيق إذاعة.</p>
+    <a class="btn" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>تحميل</a>
+    <div class="link" title="نسخ الرابط"></div>
+    <div class="notes"></div>
+  </div>
+</div>
+
+<section class="help">
+  <h3>التثبيت على التلفزيون (Fire TV / Android TV)</h3>
+  <ol>
+    <li>ثبّت تطبيق <b>Downloader</b> من متجر التلفزيون.</li>
+    <li>فعّل التثبيت من مصادر غير معروفة لتطبيق Downloader من الإعدادات.</li>
+    <li>افتح Downloader واكتب رابط «إذاعة TV» المكتوب في البطاقة فوق، ثم ثبّت.</li>
+    <li>بعدها التحديثات توصل من داخل التطبيق تلقائياً.</li>
+  </ol>
+</section>
+
+<section class="help">
+  <h3>التثبيت على الجوال أو شاشة السيارة</h3>
+  <ol>
+    <li>اضغط «تحميل» وافتح الملف بعد ما يخلص.</li>
+    <li>إذا طلب، اسمح للمتصفح بتثبيت التطبيقات.</li>
+    <li>التطبيق يتحدّث بنفسه والقوائم تتجدّد أونلاين.</li>
+  </ol>
+</section>
+
+<footer>إذاعة · <span id="yr"></span></footer>
+</div>
+<div class="toast" id="toast">تم نسخ الرابط</div>
+
+<script>
+const RAW = "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/";
+document.getElementById("yr").textContent = new Date().getFullYear();
+function toast(){const t=document.getElementById("toast");t.classList.add("on");setTimeout(()=>t.classList.remove("on"),1600)}
+document.querySelectorAll(".card").forEach(async card=>{
+  try{
+    const r = await fetch(RAW + card.dataset.json + "?t=" + Date.now(), {cache:"no-store"});
+    const j = await r.json();
+    card.querySelector(".v").textContent = "نسخة " + String(j.versionName).replace(/-ar$/,"");
+    card.querySelector(".btn").href = j.apkUrl;
+    const l = card.querySelector(".link");
+    l.textContent = j.apkUrl;
+    l.onclick = () => { navigator.clipboard && navigator.clipboard.writeText(j.apkUrl).then(toast); };
+    card.querySelector(".notes").textContent = j.notes || "";
+    if(!j.notes) card.querySelector(".notes").remove();
+  }catch(e){ card.querySelector(".v").textContent = "تعذّر التحميل"; }
+});
+fetch(RAW + "stations.json?t=" + Date.now()).then(r=>r.json()).then(s=>{
+  let n=0; (function walk(o){ if(Array.isArray(o)) o.forEach(walk); else if(o&&typeof o==="object"){ if(o.url||o.stream) n++; Object.values(o).forEach(v=>{if(typeof v==="object")walk(v)}); } })(s);
+  if(n) document.getElementById("nSt").textContent = n + "+";
+}).catch(()=>{});
+</script>
+</body>
+</html>
