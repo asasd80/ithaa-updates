@@ -1,5 +1,5 @@
 {
- "version": 74,
+ "version": 75,
  "lists": {
   "mine": [
    {
@@ -6035,6 +6035,27 @@
     "codec": "MP3",
     "bitrate": 128,
     "hls": 0,
+    "lastcheckok": 1
+   },
+   {
+    "stationuuid": "ithaa-tn-19620d94",
+    "changeuuid": "19620d94-4796-52aa-9475-751db01655dd",
+    "name": "إذاعة الكاف",
+    "url": "https://tv.radiotunisienne.tn/radiotn/kef_video/playlist.m3u8",
+    "url_resolved": "https://tv.radiotunisienne.tn/radiotn/kef_video/playlist.m3u8",
+    "homepage": "https://www.tunisie-radio.com/radio-le-kef",
+    "favicon": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/logos/icons/countries-ithaa-tn-19620d94.png",
+    "tags": "tunisia",
+    "country": "تونس",
+    "countrycode": "TN",
+    "state": "",
+    "language": "arabic",
+    "votes": 0,
+    "clickcount": 0,
+    "clicktrend": 0,
+    "codec": "MP3",
+    "bitrate": 128,
+    "hls": 1,
     "lastcheckok": 1
    },
    {
