@@ -1,5 +1,5 @@
 {
- "version": 75,
+ "version": 76,
  "lists": {
   "mine": [
    {
@@ -1459,6 +1459,27 @@
     "name": "تلاوات متنوعة لمختلف القراء",
     "url": "https://qurango.net/radio/mix",
     "url_resolved": "https://qurango.net/radio/mix",
+    "homepage": "https://www.mp3quran.net",
+    "favicon": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/logos/icons/islam-18cb5123-8a0a-560c-b623-c6835009e829.png",
+    "tags": "إسلامية,islam,quran",
+    "country": "السعودية",
+    "countrycode": "SA",
+    "state": "",
+    "language": "arabic",
+    "votes": 0,
+    "clickcount": 0,
+    "clicktrend": 0,
+    "codec": "MP3",
+    "bitrate": 128,
+    "hls": 0,
+    "lastcheckok": 1
+   },
+   {
+    "stationuuid": "b561d2d9-cab7-48c6-92b0-9c93e78d6560",
+    "changeuuid": "4179b305-1954-4bf7-a8d3-69a29d8616d7",
+    "name": "تلاوات متنوعة",
+    "url": "https://backup.qurango.net/radio/mix",
+    "url_resolved": "https://backup.qurango.net/radio/mix",
     "homepage": "https://www.mp3quran.net",
     "favicon": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/logos/icons/islam-18cb5123-8a0a-560c-b623-c6835009e829.png",
     "tags": "إسلامية,islam,quran",
