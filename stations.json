@@ -1,5 +1,5 @@
 {
- "version": 76,
+ "version": 77,
  "lists": {
   "mine": [
    {
@@ -1499,8 +1499,8 @@
     "stationuuid": "07e7bb69-7bd1-5b6b-8bd7-8a2fc007adaf",
     "changeuuid": "",
     "name": "تلاوات خاشعة",
-    "url": "https://qurango.net/radio/salma",
-    "url_resolved": "https://qurango.net/radio/salma",
+    "url": "https://qurango.net/radio/tarateel",
+    "url_resolved": "https://qurango.net/radio/tarateel",
     "homepage": "https://www.mp3quran.net",
     "favicon": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/logos/icons/islam-07e7bb69-7bd1-5b6b-8bd7-8a2fc007adaf.png",
     "tags": "إسلامية,islam,quran",
