@@ -1,5 +1,5 @@
 {
- "version": 72,
+ "version": 73,
  "lists": {
   "mine": [
    {
@@ -6025,27 +6025,6 @@
     "url_resolved": "https://radio.radiotunisienne.tn/gafsa",
     "homepage": "https://www.tunisie-radio.com/radio-gafsa",
     "favicon": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/logos/icons/countries-ithaa-tn-1731ba18.png",
-    "tags": "tunisia",
-    "country": "تونس",
-    "countrycode": "TN",
-    "state": "",
-    "language": "arabic",
-    "votes": 0,
-    "clickcount": 0,
-    "clicktrend": 0,
-    "codec": "MP3",
-    "bitrate": 128,
-    "hls": 0,
-    "lastcheckok": 1
-   },
-   {
-    "stationuuid": "ithaa-tn-19620d94",
-    "changeuuid": "19620d94-4796-52aa-9475-751db01655dd",
-    "name": "إذاعة الكاف",
-    "url": "https://radio.radiotunisienne.tn/kef",
-    "url_resolved": "https://radio.radiotunisienne.tn/kef",
-    "homepage": "https://www.tunisie-radio.com/radio-le-kef",
-    "favicon": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/logos/icons/countries-ithaa-tn-19620d94.png",
     "tags": "tunisia",
     "country": "تونس",
     "countrycode": "TN",
