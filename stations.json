@@ -1,5 +1,5 @@
 {
- "version": 73,
+ "version": 74,
  "lists": {
   "mine": [
    {
@@ -2030,26 +2030,25 @@
     "languagecodes": "ar"
    },
    {
-    "stationuuid": "f6525431-74d1-4357-a5ec-af5bc4ce4e10",
-    "changeuuid": "f6525431-74d1-4357-a5ec-af5bc4ce4e10",
-    "name": "الرقية الشرعية - العفاسي",
-    "url": "https://serverkw.quran-uni.com:8028/;",
-    "url_resolved": "https://serverkw.quran-uni.com:8028/;",
-    "homepage": "",
-    "favicon": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/logos/icons/islam-f6525431-74d1-4357-a5ec-af5bc4ce4e10.png",
-    "tags": "islam,quran,arabic",
-    "country": "",
-    "countrycode": "KW",
+    "stationuuid": "17f56fda-c19b-48f6-bc07-deb0aced5e59",
+    "changeuuid": "dda3794a-c260-4535-95e2-6392730a5dae",
+    "name": "الرقية الشرعية - قرآن جو",
+    "url": "https://qurango.net/radio/roqiah",
+    "url_resolved": "https://qurango.net/radio/roqiah",
+    "homepage": "https://www.mp3quran.net",
+    "favicon": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/logos/icons/islam-adb32913-f813-56ba-a65f-131b74bd8bae.png",
+    "tags": "إسلامية,islam,quran",
+    "country": "السعودية",
+    "countrycode": "SA",
     "state": "",
     "language": "arabic",
     "votes": 0,
     "clickcount": 0,
     "clicktrend": 0,
     "codec": "MP3",
-    "bitrate": 0,
+    "bitrate": 128,
     "hls": 0,
-    "lastcheckok": 1,
-    "languagecodes": "ar"
+    "lastcheckok": 1
    },
    {
     "stationuuid": "9b0cfef5-2145-4a0a-82af-d0233aee3560",
