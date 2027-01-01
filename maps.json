@@ -1,0 +1,108 @@
+{
+ "version": "20261231",
+ "base": "https://raw.githubusercontent.com/asasd80/ithaa-updates/maps/",
+ "maps": [
+  {
+   "id": "kw",
+   "ar": "الكويت",
+   "en": "Kuwait",
+   "size": 24491032,
+   "sha256": "7c75b341cee4dfe0d6f376803dbb937057e83caa1ed34c3b94850f0cadda09b7",
+   "parts": [
+    "kw.pmtiles.000"
+   ],
+   "bbox": [
+    46.5,
+    28.5,
+    48.5,
+    30.15
+   ]
+  },
+  {
+   "id": "bh",
+   "ar": "البحرين",
+   "en": "Bahrain",
+   "size": 7901408,
+   "sha256": "2316a22b1246abafda545b5756493197cf382be086822998cf5259e32c0e8351",
+   "parts": [
+    "bh.pmtiles.000"
+   ],
+   "bbox": [
+    50.3,
+    25.75,
+    50.85,
+    26.35
+   ]
+  },
+  {
+   "id": "qa",
+   "ar": "قطر",
+   "en": "Qatar",
+   "size": 28072944,
+   "sha256": "b0270894965b941bbc1f5f88ccec6862d9f9088c3976269cf0a0c3fd34c535b6",
+   "parts": [
+    "qa.pmtiles.000"
+   ],
+   "bbox": [
+    50.7,
+    24.45,
+    51.7,
+    26.2
+   ]
+  },
+  {
+   "id": "ae",
+   "ar": "الإمارات",
+   "en": "UAE",
+   "size": 105987837,
+   "sha256": "0a41bb94ec5628d739cc82de479eca5f085c5ceb77c8a99f9f25b5b1538fff16",
+   "parts": [
+    "ae.pmtiles.000",
+    "ae.pmtiles.001"
+   ],
+   "bbox": [
+    51.5,
+    22.5,
+    56.5,
+    26.1
+   ]
+  },
+  {
+   "id": "om",
+   "ar": "عُمان",
+   "en": "Oman",
+   "size": 166128897,
+   "sha256": "33b44c2e8176060ac9e88b938b8a83787c434fc73fe06207846d7a384f2adc4b",
+   "parts": [
+    "om.pmtiles.000",
+    "om.pmtiles.001"
+   ],
+   "bbox": [
+    51.8,
+    16.6,
+    59.9,
+    26.5
+   ]
+  },
+  {
+   "id": "sa",
+   "ar": "السعودية",
+   "en": "Saudi Arabia",
+   "size": 468253881,
+   "sha256": "6431105f0e1d6bbc9eca24b742d9f060d6f123fd07e1c3b4bcad685c539ab12a",
+   "parts": [
+    "sa.pmtiles.000",
+    "sa.pmtiles.001",
+    "sa.pmtiles.002",
+    "sa.pmtiles.003",
+    "sa.pmtiles.004"
+   ],
+   "bbox": [
+    34.4,
+    16.3,
+    55.7,
+    32.2
+   ]
+  }
+ ]
+}
