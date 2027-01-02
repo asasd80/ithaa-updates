@@ -1,8 +1,8 @@
 {
-  "versionCode": 169,
-  "versionName": "6.0-ar",
-  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/ithaa-6.0.apk",
-  "sha256": "b1581e054811e1338ca27cb80047a477b7bdf8a8593011fcaeff8a3f5569ee92",
+  "versionCode": 170,
+  "versionName": "6.0.1-ar",
+  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/ithaa-6.0.1.apk",
+  "sha256": "deaf88731a522ecd93253c2412ed21645b71b48a07334e357f5d5ea39f68d4e0",
   "minVersionCode": 0,
-  "notes": "• أعمدة صوت LED حقيقية في المشغّل (تُطفأ من الزر أو الإعدادات)\n• قائمة «المزيد» الزجاجية\n• قائمة الأغاني من اسم الأغنية التالية\n• زر رجوع في المشغّل\n• محطات أكثر في صفحات الدول"
+  "notes": "• تظليل الخلفية خلف المشغّل (زر جديد + شريط في الإعدادات)\n• إصلاح: زر «قائمة الأغاني» ما عاد ينقص في الشاشات الصغيرة"
 }
