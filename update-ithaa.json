@@ -1,8 +1,8 @@
 {
-  "versionCode": 166,
-  "versionName": "5.9.7-ar",
-  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/ithaa-5.9.7.apk",
-  "sha256": "abbb2677acd715a8b36fde1616be2cd171f5aa1d91aaf2ac27b56e8b21459510",
+  "versionCode": 169,
+  "versionName": "6.0-ar",
+  "apkUrl": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/apks/ithaa-6.0.apk",
+  "sha256": "b1581e054811e1338ca27cb80047a477b7bdf8a8593011fcaeff8a3f5569ee92",
   "minVersionCode": 0,
-  "notes": "• إصلاح: تموّج الزجاج كان يتوقف بعد لمس البطاقة"
+  "notes": "• أعمدة صوت LED حقيقية في المشغّل (تُطفأ من الزر أو الإعدادات)\n• قائمة «المزيد» الزجاجية\n• قائمة الأغاني من اسم الأغنية التالية\n• زر رجوع في المشغّل\n• محطات أكثر في صفحات الدول"
 }
