@@ -1,5 +1,5 @@
 {
- "version": 78,
+ "version": 79,
  "lists": {
   "mine": [
    {
@@ -7798,6 +7798,11 @@
   "c2d44a38-eec9-4f2b-83f6-cbe14e7e6f71": "https://raw.githubusercontent.com/asasd80/ithaa-updates/main/logos/icons/rb-c2d44a38-eec9-4f2b-83f6-cbe14e7e6f71.png"
  },
  "countryHide": [
+  "exclusive.radio",
+  "uber.radio",
+  "mystreaming.net",
+  "positivity.radio",
+  "streeemer.com",
   "quran-uni.com",
   "mp3quran.net",
   "qurango.net",
